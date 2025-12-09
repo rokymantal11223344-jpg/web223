@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Next-Level Professional Website</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f1724;
+  --accent:#00d1ff;
+  --accent2:#7b61ff;
+  --muted:#94a3b8;
+  --card-bg:#131c2e;
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:var(--bg);color:#fff;scroll-behavior:smooth;}
+
+/* Navigation */
+nav{position:fixed;top:0;left:0;width:100%;background:rgba(15,23,36,0.9);display:flex;justify-content:space-between;align-items:center;padding:12px 24px;z-index:1000;backdrop-filter:blur(6px);}
+nav .logo{font-weight:700;font-size:20px;color:var(--accent);}
+nav ul{display:flex;gap:18px;list-style:none;}
+nav ul li a{color:#fff;text-decoration:none;padding:6px 12px;border-radius:6px;transition:0.3s;}
+nav ul li a:hover{background:var(--accent);color:#111;}
+
+/* Hero Section */
+.hero{position:relative;height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;}
+.hero video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-1;}
+.hero .content{position:relative;z-index:2;color:#fff;}
+.hero h1{font-size:48px;animation:fadeUp 1.2s ease forwards;}
+.hero p{font-size:20px;margin-top:12px;color:var(--muted);animation:fadeUp 1.4s ease forwards;}
+.hero .cta{margin-top:20px;display:flex;gap:12px;justify-content:center;}
+.hero .cta button{padding:12px 24px;border:none;border-radius:6px;background:var(--accent);color:#111;font-weight:600;cursor:pointer;transition:.3s;}
+.hero .cta button:hover{background:var(--accent2);}
+@keyframes fadeUp{0%{opacity:0;transform:translateY(20px);}100%{opacity:1;transform:translateY(0);}}
+
+/* Sections */
+section{padding:80px 24px;max-width:1200px;margin:auto;}
+section h2{text-align:center;font-size:32px;margin-bottom:36px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;}
+.card{background:var(--card-bg);border-radius:12px;padding:20px;transition:all .3s ease;position:relative;overflow:hidden;}
+.card:hover{transform:translateY(-8px);}
+.portfolio-card{transition: transform .35s ease, box-shadow .35s ease;cursor:pointer;}
+.portfolio-card:hover{transform:scale(1.05);box-shadow:0 20px 40px rgba(2,6,23,0.6);}
+.feedback-card{background:rgba(255,255,255,0.06);backdrop-filter:blur(6px);border-radius:12px;padding:18px;transition:transform .3s,box-shadow .3s;}
+.feedback-card:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 12px 28px rgba(0,0,0,0.5);}
+.feedback-card .name{font-weight:600;margin-top:8px;}
+.feedback-card .role{font-size:12px;color:var(--muted);}
+.feedback-card .stars{color:gold;margin:6px 0;}
+.team-card{background:var(--card-bg);border-radius:12px;padding:16px;text-align:center;transition:all .35s;cursor:pointer;}
+.team-card img{border-radius:50%;width:80px;height:80px;object-fit:cover;margin-bottom:12px;}
+.team-card:hover{transform:translateY(-8px) scale(1.03) rotateY(5deg);box-shadow:0 14px 28px rgba(0,0,0,0.6);}
+.team-card h4{margin-bottom:4px;}
+.team-card p{color:var(--muted);font-size:13px;}
+form.contact-form{display:flex;flex-direction:column;gap:14px;max-width:400px;margin:auto;}
+form.contact-form input,form.contact-form textarea{padding:10px;border-radius:6px;border:1px solid rgba(255,255,255,0.2);background:rgba(255,255,255,0.04);color:#fff;}
+form.contact-form button{padding:12px;border:none;border-radius:6px;background:var(--accent);color:#111;font-weight:600;cursor:pointer;transition:0.3s;}
+form.contact-form button:hover{background:var(--accent2);}
+.login-card{background:var(--card-bg);border-radius:12px;padding:24px;max-width:320px;margin:auto;transition:all .35s ease;}
+.login-card input{display:block;width:100%;padding:10px;margin:10px 0;border-radius:6px;border:none;background:rgba(255,255,255,0.04);color:#fff;}
+.login-card button{width:100%;padding:12px;border:none;border-radius:6px;background:var(--accent);color:#111;font-weight:600;cursor:pointer;transition:0.3s;}
+.login-card button:hover{background:var(--accent2);}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+  <div class="logo">AsadWeb</div>
+  <ul>
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#feedback">Feedback</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#login">Login</a></li>
+  </ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero" id="hero">
+  <video autoplay muted loop>
+    <source src="https://www.w3schools.com/howto/rain.mp4" type="video/mp4">
+  </video>
+  <div class="content">
+    <h1>Welcome to My Website</h1>
+    <p>World-Class Interactive UI & Portfolio</p>
+    <div class="cta">
+      <button>View Portfolio</button>
+      <button>Contact Me</button>
+    </div>
+  </div>
+</section>
+
+<!-- Portfolio -->
+<section id="portfolio">
+  <h2>Portfolio</h2>
+  <div class="grid">
+    <div class="card portfolio-card"><h3>Project One</h3><p>Modern UI/UX Design</p></div>
+    <div class="card portfolio-card"><h3>Project Two</h3><p>Web Application</p></div>
+    <div class="card portfolio-card"><h3>Project Three</h3><p>Creative Animation</p></div>
+    <div class="card portfolio-card"><h3>Project Four</h3><p>Interactive Dashboard</p></div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <h2>Services</h2>
+  <div class="grid">
+    <div class="card"><h3>Web Design</h3><p>Responsive and modern websites.</p></div>
+    <div class="card"><h3>UI/UX</h3><p>User-centric design approach.</p></div>
+    <div class="card"><h3>Animations</h3><p>Interactive hover & transformations.</p></div>
+    <div class="card"><h3>SEO Optimization</h3><p>Improve search engine ranking.</p></div>
+  </div>
+</section>
+
+<!-- Feedback -->
+<section id="feedback">
+  <h2>Feedback</h2>
+  <div class="grid">
+    <div class="feedback-card"><h3>★★★★★</h3><p>Excellent design and smooth animations!</p><p class="name">– Sarah Khan</p></div>
+    <div class="feedback-card"><h3>★★★★★</h3><p>Highly recommend for modern websites.</p><p class="name">– Ali Raza</p></div>
+    <div class="feedback-card"><h3>★★★★★</h3><p>Clean UI with interactive cards.</p><p class="name">– Hira Malik</p></div>
+    <div class="feedback-card"><h3>★★★★★</h3><p>Professional look and feel!</p><p class="name">– Ahmed Khan</p></div>
+  </div>
+</section>
+
+<!-- Team -->
+<section id="team">
+  <h2>Our Team</h2>
+  <div class="grid">
+    <div class="team-card"><img src="https://i.pravatar.cc/100?img=32"><h4>Ali Raza</h4><p>Front-End Developer</p></div>
+    <div class="team-card"><img src="https://i.pravatar.cc/100?img=33"><h4>Hira Malik</h4><p>UI/UX Designer</p></div>
+    <div class="team-card"><img src="https://i.pravatar.cc/100?img=34"><h4>Sarah Khan</h4><p>Back-End Developer</p></div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea rows="4" placeholder="Message"></textarea>
+    <button>Send Message</button>
+  </form>
+</section>
+
+<!-- Login -->
+<section id="login">
+  <h2>Login</h2>
+  <div class="login-card">
+    <input type="text" placeholder="Username">
+    <input type="password" placeholder="Password">
+    <button>Login</button>
+  </div>
+</section>
+
+<script>
+const cards = document.querySelectorAll('.card, .feedback-card, .team-card');
+cards.forEach(card => {
+  card.addEventListener('mouseenter', ()=>{
+    card.style.transform='translateY(-10px) scale(1.03)';
+    card.style.boxShadow='0 15px 30px rgba(0,0,0,0.5)';
+  });
+  card.addEventListener('mouseleave', ()=>{
+    card.style.transform='translateY(0)';
+    card.style.boxShadow='none';
+  });
+});
+</script>
+
+</body>
+</html>
